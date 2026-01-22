@@ -1,0 +1,11 @@
+__pycache__/
+animation.py
+spyrograph.py
+
+
+venv/
+
+
+
+.DS_Store
+Thumbs.db
